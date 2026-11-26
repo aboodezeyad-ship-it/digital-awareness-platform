@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aboodezeyad-ship-it.github.io/digital-awareness-platform/sitemap.xml
